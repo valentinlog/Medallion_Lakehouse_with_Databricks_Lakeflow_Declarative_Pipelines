@@ -1,0 +1,11 @@
+transaction_id,customer_id,transaction_date,product_id,product_name,quantity,sales_amount,payment_method
+2001,1,2023-02-20,P101,Wireless Mouse,2,39.98,card
+2002,2,2023-03-25,P102,Mechanical Keyboard,1,79.99,paypal
+2003,3,2023-05-15,P103,27-inch Monitor,1,189.99,card
+2004,4,2023-07-08,P104,USB-C Hub,3,59.97,cash
+2005,5,2023-09-21,P105,Laptop Stand,1,49.99,card
+2006,6,2023-11-14,P106,Noise Cancelling Headphones,1,129.99,paypal
+2007,7,2024-01-12,P107,Webcam,2,99.98,card
+2008,8,2024-03-29,P108,Portable SSD,1,119.99,cash
+2009,9,2024-06-19,P109,Gaming Chair,1,249.99,card
+2010,10,2024-08-27,P110,Smartwatch,1,199.99,paypal

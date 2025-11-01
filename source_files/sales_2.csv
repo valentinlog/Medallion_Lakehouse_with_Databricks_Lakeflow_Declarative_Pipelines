@@ -1,0 +1,51 @@
+transaction_id,customer_id,transaction_date,product_id,product_name,quantity,sales_amount,payment_method
+2021,11,2024-09-20,P121,Wireless Mouse,2,39.98,card
+2022,12,2024-10-12,P122,Mechanical Keyboard,1,79.99,paypal
+2023,13,2024-10-25,P123,27-inch Monitor,1,189.99,card
+2024,14,2024-11-07,P124,USB-C Hub,3,59.97,cash
+2025,15,2024-11-22,P125,Laptop Stand,2,99.98,card
+2026,16,2024-12-06,P126,Noise Cancelling Headphones,1,129.99,paypal
+2027,17,2024-12-19,P127,Webcam,2,99.98,card
+2028,18,2025-01-06,P128,Portable SSD,1,119.99,cash
+2029,19,2025-01-23,P129,Gaming Chair,1,249.99,card
+2030,20,2025-02-09,P130,Smartwatch,3,599.97,paypal
+2031,11,2024-09-25,P131,Wireless Mouse,1,19.99,cash
+2032,12,2024-10-16,P132,Mechanical Keyboard,3,239.97,card
+2033,13,2024-10-28,P133,27-inch Monitor,2,379.98,paypal
+2034,14,2024-11-10,P134,USB-C Hub,1,19.99,card
+2035,15,2024-11-25,P135,Laptop Stand,1,49.99,cash
+2036,16,2024-12-10,P136,Noise Cancelling Headphones,2,259.98,card
+2037,17,2024-12-22,P137,Webcam,1,49.99,paypal
+2038,18,2025-01-09,P138,Portable SSD,2,239.98,card
+2039,19,2025-01-26,P139,Gaming Chair,1,249.99,cash
+2040,20,2025-02-12,P140,Smartwatch,1,199.99,card
+2041,11,2024-09-28,P141,Wireless Mouse,1,19.99,paypal
+2042,12,2024-10-20,P142,Mechanical Keyboard,2,159.98,cash
+2043,13,2024-11-01,P143,27-inch Monitor,1,189.99,card
+2044,14,2024-11-12,P144,USB-C Hub,2,39.98,paypal
+2045,15,2024-11-27,P145,Laptop Stand,1,49.99,card
+2046,16,2024-12-13,P146,Noise Cancelling Headphones,1,129.99,cash
+2047,17,2024-12-24,P147,Webcam,3,149.97,card
+2048,18,2025-01-11,P148,Portable SSD,1,119.99,paypal
+2049,19,2025-01-28,P149,Gaming Chair,2,499.98,card
+2050,20,2025-02-15,P150,Smartwatch,1,199.99,cash
+2051,11,2024-09-30,P151,Wireless Mouse,2,39.98,card
+2052,12,2024-10-23,P152,Mechanical Keyboard,1,79.99,paypal
+2053,13,2024-11-03,P153,27-inch Monitor,1,189.99,card
+2054,14,2024-11-15,P154,USB-C Hub,3,59.97,cash
+2055,15,2024-11-29,P155,Laptop Stand,2,99.98,card
+2056,16,2024-12-16,P156,Noise Cancelling Headphones,1,129.99,paypal
+2057,17,2024-12-26,P157,Webcam,2,99.98,card
+2058,18,2025-01-13,P158,Portable SSD,1,119.99,cash
+2059,19,2025-01-30,P159,Gaming Chair,1,249.99,card
+2060,20,2025-02-18,P160,Smartwatch,3,599.97,paypal
+2061,11,2024-10-02,P161,Wireless Mouse,1,19.99,card
+2062,12,2024-10-26,P162,Mechanical Keyboard,2,159.98,cash
+2063,13,2024-11-05,P163,27-inch Monitor,1,189.99,paypal
+2064,14,2024-11-18,P164,USB-C Hub,2,39.98,card
+2065,15,2024-12-01,P165,Laptop Stand,1,49.99,cash
+2066,16,2024-12-18,P166,Noise Cancelling Headphones,2,259.98,card
+2067,17,2024-12-28,P167,Webcam,1,49.99,paypal
+2068,18,2025-01-16,P168,Portable SSD,2,239.98,card
+2069,19,2025-02-02,P169,Gaming Chair,1,249.99,cash
+2070,20,2025-02-20,P170,Smartwatch,1,199.99,card
